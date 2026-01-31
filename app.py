@@ -4,7 +4,7 @@ import streamlit.components.v1 as components
 
 st.set_page_config(page_title="Pulsing Heart", layout="centered")
 
-TEXT_LINE = "给冷沁霓的爱心代码 💙"  # 修改这一行文字即可
+TEXT_LINE = "HEART_TEXT"
 
 CANVAS_W = 640
 CANVAS_H = 640
@@ -265,3 +265,4 @@ html = f"""
 """
 
 components.html(html, height=CANVAS_H + 80, width=CANVAS_W + 20)
+
